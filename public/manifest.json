@@ -1,0 +1,29 @@
+{
+  "short_name": "Nari Vastaram",
+  "name": "Nari Vastaram – Ethnic Elegance for Every Woman",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "48x48 72x72 96x96 144x144 192x192 256x256 384x384 512x512",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "assets/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "assets/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#b31567",
+  "background_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "description": "Shop elegant and handcrafted Indian ethnic wear designed to embrace the spirit of womanhood. Nari Vastaram offers graceful sarees, suits, and more—with a modern, secure shopping experience.",
+  "scope": "/",
+  "lang": "en-IN"
+}
